@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /quan-tri/
+Disallow: /api/admin/
+Sitemap: https://vintech-vietnam.socialpanel16.chatgpt.site/sitemap.xml

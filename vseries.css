@@ -1,0 +1,153 @@
+.vseries-detail .detail-layout{gap:36px;align-items:start}.vseries-detail .imported-description{font-size:16px;line-height:1.85;min-width:0}.vseries-detail .imported-description h2{font-size:25px;line-height:1.4;margin:24px 0 12px}.vseries-detail .imported-description h3{font-size:17px;line-height:1.5}.vseries-detail section[id]{scroll-margin-top:120px}.vs-lead{font-size:18px;color:#253858}.vs-toc{padding:18px 22px;background:#f4f6fb;border:1px solid #e0e5ef;border-radius:12px;margin:20px 0}.vs-toc a{display:inline-block;margin:4px 14px 4px 0;color:#343782}.vs-highlights,.vs-related-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vs-highlights>div,.vs-related-links>a{padding:16px;border:1px solid #e0e5ef;border-radius:10px;background:#fafbfe}.vs-highlights p,.vs-related-links p{margin:6px 0}.vs-feature-photo{margin:22px 0}.vs-feature-photo img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain;border-radius:10px;background:#f7f8fb}.vs-feature-photo figcaption{font-size:13px;color:#68758c;margin-top:7px}.vseries-detail details{border-bottom:1px solid #e0e5ef;padding:14px 0}.vseries-detail summary{font-weight:600;cursor:pointer}.vs-consult{background:#f1f4fb;padding:20px;border-radius:12px;margin-top:24px}@media(max-width:680px){.vs-highlights,.vs-related-links{grid-template-columns:1fr}.vseries-detail .detail-layout{gap:22px}.vseries-detail .imported-description h2{font-size:22px}}
+
+.vs-related-links a{display:block;color:inherit;text-decoration:none}.vs-related-links span{display:block;margin-top:8px;font-size:14px;color:#65738a}.vs-toc strong{display:block}.vs-eyebrow{font-size:12px;letter-spacing:.12em;color:#07839a}
+/* Shared V Series rhythm: compact facts and a clearly placed document action. */
+body .vseries-detail .imported-description{font-size:1rem;line-height:1.75}
+body .vseries-detail .imported-description section{margin:0 0 24px;padding:0}
+body .vseries-detail .imported-description .vs-highlights{gap:10px;align-items:stretch}
+body .vseries-detail .imported-description .vs-highlights>div{padding:14px 16px;min-height:0;display:flex;flex-direction:column;justify-content:flex-start}
+body .vseries-detail .imported-description .vs-highlights h3{font-size:1rem;line-height:1.45;margin:0 0 6px;font-weight:600;color:#52627a}
+body .vseries-detail .imported-description .vs-highlights p{font-size:1rem;line-height:1.6;margin:0;color:#1b2942}
+body .vseries-detail .imported-description .vs-highlights>div:last-child:nth-child(odd){grid-column:1/-1}
+body .vseries-detail .imported-description h2{font-size:1.5rem;line-height:1.4;margin:20px 0 12px!important}
+body .vseries-detail .imported-description>h2:first-child{margin-top:0!important}
+body .vseries-detail .imported-description p{margin:0 0 12px}
+body .vseries-detail .vs-highlights+p{margin-top:14px}
+body .vseries-detail .vs-feature-photo{margin:18px 0}
+body .vseries-detail .vs-feature-photo img{margin:0;max-height:340px}
+body .vseries-detail .product-information{gap:28px;grid-template-columns:minmax(0,1.8fr) minmax(280px,1fr)}
+body .vseries-detail .product-information>aside h2{font-size:1.25rem;margin:0 0 12px!important}
+body .vseries-detail .product-resources.vs-resources{margin-top:16px;padding:18px;border:1px solid #dfe5ef;border-radius:12px;background:#f7f9fd}
+.vs-resource-label{display:block;font-size:.75rem;letter-spacing:.08em;color:#087f96;font-weight:600;margin-bottom:8px}
+body .vseries-detail .vs-resources p{font-size:1rem;line-height:1.65;margin:0 0 14px;color:#52627a}
+body .vseries-detail .vs-resources .btn{min-height:44px;font-size:.9375rem;padding:10px 16px;margin:0;background:white}
+body .vseries-detail .vs-toc{padding:14px 18px;margin:16px 0 20px}
+body .vseries-detail .vs-consult{padding:18px;margin-top:20px}
+body .vseries-detail .vs-consult h2{margin-top:0!important}
+@media(max-width:900px){body .vseries-detail .product-information{grid-template-columns:1fr;gap:20px}}
+@media(max-width:680px){body .vseries-detail .imported-description h2{font-size:1.375rem}body .vseries-detail .imported-description .vs-highlights{grid-template-columns:1fr}body .vseries-detail .imported-description .vs-highlights>div{padding:12px 14px}.vs-resource-label{font-size:.75rem}}
+.vs-family-links{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.vs-family-links a.chip{font-size:14px!important;padding:7px 10px!important;color:#343782;background:#f0f3fa;text-decoration:none;line-height:1.5}.vs-family-links a:hover{text-decoration:underline}
+
+/* Shared product image stage and full-image zoom. */
+.detail-layout > *,
+.vs-gallery { min-width: 0; }
+.vs-main-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 380px;
+  padding: clamp(10px, 2vw, 22px);
+  border: 1px solid #dfe5ef;
+  border-radius: 12px;
+  background: #fff;
+}
+button.vs-main-photo { cursor: zoom-in; }
+.vs-main-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.vs-zoom-label {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 6px 10px;
+  border: 1px solid #dbe2ec;
+  border-radius: 6px;
+  background: #fff;
+  color: #34456a;
+  font: 600 .8125rem/1.4 'Be Vietnam Pro', sans-serif;
+}
+.vs-thumbs {
+  display: flex;
+  max-width: 100%;
+  gap: 8px;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  padding: 4px;
+  margin: 6px -4px 0;
+}
+.vs-thumbs button {
+  flex: 0 0 72px;
+  height: 60px;
+  padding: 4px;
+  border: 1px solid #dbe2ed;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+.vs-thumbs button[aria-pressed="true"] {
+  border-color: #343782;
+  box-shadow: inset 0 0 0 1px #343782;
+}
+.vs-thumbs img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.vs-photo-caption {
+  display: block;
+  margin-top: 8px;
+  color: #68758c;
+  font-size: .8125rem;
+  line-height: 1.5;
+}
+.vs-lightbox {
+  width: min(960px, 94vw);
+  max-width: 94vw;
+  max-height: 94dvh;
+  padding: 14px;
+  border: 0;
+  border-radius: 14px;
+  background: #fff;
+}
+.vs-lightbox::backdrop { background: #101b33d9; }
+.vs-lightbox img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(70dvh, 670px);
+  object-fit: contain;
+}
+.vs-lightbox-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.vs-photo-count {
+  min-width: 38px;
+  color: #52627a;
+  font-size: .875rem;
+  text-align: center;
+}
+.vs-lightbox button {
+  min-height: 44px;
+  padding: 7px 12px;
+  border: 1px solid #dbe2ed;
+  border-radius: 8px;
+  background: #f4f6fb;
+  color: #27365c;
+  font: 500 .875rem/1.5 'Be Vietnam Pro', sans-serif;
+  cursor: pointer;
+}
+.vs-close-photo { margin-inline-start: auto; }
+.vs-lightbox button:focus-visible,
+.vs-gallery button:focus-visible {
+  outline: 3px solid #119bbc;
+  outline-offset: 2px;
+}
+@media (max-width: 680px) {
+  .vs-main-photo { max-height: 315px; }
+  .vs-thumbs button { flex-basis: 64px; height: 54px; }
+  .vs-zoom-label { right: 8px; bottom: 8px; }
+  .vs-lightbox img { max-height: min(55dvh, 445px); }
+}
+@media (max-width: 405px) {
+  .vs-close-photo { flex-basis: 100%; }
+}

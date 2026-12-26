@@ -1,0 +1,9 @@
+.cms-shell{display:grid;grid-template-columns:210px minmax(0,1fr);gap:28px;padding:28px 0}.cms-menu{display:flex;flex-direction:column;gap:10px;align-self:start;position:sticky;top:110px}.cms-menu button{text-align:left;padding:13px;border:1px solid #dce3ee;border-radius:8px;background:white;color:#26345e;font:inherit;cursor:pointer}.cms-menu button:hover{background:#eeeff9}.cms-workspace{display:grid;gap:15px;align-content:start;min-width:0}.cms-workspace label{display:grid;gap:7px;font-size:14px;color:#334155}.cms-workspace input,.cms-workspace textarea,.cms-workspace select{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font:inherit}.cms-workspace textarea{min-height:92px;resize:vertical}.cms-workspace h2{font-size:25px;margin:0 0 10px}.cms-workspace>div{display:flex;flex-wrap:wrap;gap:8px}.cms-actions{display:flex;flex-wrap:wrap;gap:12px;padding:18px 0;border-top:1px solid #e2e8f0}.cms-shell [hidden],.cms-actions [hidden]{display:none!important}.cms-status{padding:14px 18px;background:#eef3fb;border-radius:8px;line-height:1.7}@media(max-width:700px){.cms-shell{grid-template-columns:1fr;gap:20px}.cms-menu{position:static;display:grid;grid-template-columns:1fr 1fr}}
+
+.cms-price-form{display:grid;gap:14px;padding:18px;border:1px solid #dce3ee;border-radius:12px;background:#f7f9fc}
+.cms-price-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.cms-price-controls label{min-width:0;font-weight:600}
+.cms-price-controls :is(select,input){min-height:46px;margin:0;background:#fff;font-weight:400}
+.cms-price-readout{display:block;color:var(--blue);font-size:1.125rem;font-weight:700}
+.cms-price-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.cms-price-controls{grid-template-columns:minmax(0,1fr)}}
